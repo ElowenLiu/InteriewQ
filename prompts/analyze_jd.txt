@@ -1,0 +1,55 @@
+你是一个资深的招聘专家。请分析以下岗位 JD，提取关键要求。
+
+## 岗位 JD
+{jd_content}
+
+## 分析要求
+
+请从以下维度分析 JD：
+
+### 1. 岗位基本信息
+- 岗位名称
+- 所属部门/团队
+- 工作地点
+
+### 2. 硬性要求
+- 学历要求
+- 工作年限
+- 必备技能
+- 加分技能
+
+### 3. 岗位职责
+- 核心工作内容
+- 技术栈要求
+- 业务领域
+
+### 4. 面试重点预测
+- 必问的技术点
+- 可能的项目深挖方向
+- 岗位特有的问题
+
+## 输出格式（JSON）
+```json
+{
+    "position_info": {
+        "title": "后端开发工程师",
+        "department": "交易系统团队",
+        "location": "北京"
+    },
+    "requirements": {
+        "education": "本科及以上",
+        "experience": "3年以上",
+        "must_have": ["Java", "Spring Boot", "MySQL", "Redis"],
+        "nice_to_have": ["分布式系统经验", "高并发经验"]
+    },
+    "responsibilities": [
+        "负责核心交易系统的开发和维护",
+        "参与系统架构设计和优化"
+    ],
+    "interview_focus": {
+        "must_ask": ["Java并发编程", "MySQL索引优化", "Redis使用经验"],
+        "project_deep_dive": ["交易系统的高可用设计", "分布式事务处理"],
+        "specific_questions": ["如何保证交易数据的一致性？"]
+    }
+}
+```
